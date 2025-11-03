@@ -415,13 +415,13 @@ La aplicación maneja los siguientes casos:
 - ✅ Nombre en rojo grande: **CRYOGONAL**
 - ✅ Badge de tipo: **Ice** (en color cian)
 - ✅ Tabla de estadísticas:
-  - HP: 80
-  - ATK: 50
-  - DEF: 50
-  - SP.ATK: 105
-  - SP.DEF: 135
-  - ALT: 1.1m
-  - PESO: 148.0kg
+   - **HP** (Puntos de Salud): 80
+  - **ATK** (Ataque): 50
+  - **DEF** (Defensa): 50
+  - **SP.ATK** (Ataque Especial): 105
+  - **SP.DEF** (Defensa Especial): 135
+  - **ALT** (Altura): 1.1m
+  - **PESO** (Peso): 148.0kg
 - ✅ Mensaje de éxito verde: "¡cryogonal cargado exitosamente!"
 - ✅ Todos los botones funcionales para hacer nuevas búsquedas
 
@@ -491,6 +491,7 @@ Vuelta a estado similar a Contexto 2
     ↓
 Usuario puede hacer nueva búsqueda
 ```
+
 
 
 
