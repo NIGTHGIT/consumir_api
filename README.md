@@ -425,7 +425,7 @@ La aplicación maneja los siguientes casos:
 - ✅ Mensaje de éxito verde: "¡cryogonal cargado exitosamente!"
 - ✅ Todos los botones funcionales para hacer nuevas búsquedas
 
-![Pokémon Aleatorio - Cryogonal](./context2.PNG)
+![Pokémon Aleatorio - Cryogonal](./context2.png)
 
 ---
 
@@ -441,7 +441,7 @@ La aplicación maneja los siguientes casos:
 - ✅ El usuario puede hacer clic en cualquier sugerencia para cargar ese Pokémon
 - ✅ Sistema de autocompletado muy rápido (búsqueda local, sin solicitudes a API)
 
-![Búsqueda por Nombre - Autocompletado](./context3.PNG)
+![Búsqueda por Nombre - Autocompletado](./context3.png)
 
 ---
 
@@ -491,5 +491,6 @@ Vuelta a estado similar a Contexto 2
     ↓
 Usuario puede hacer nueva búsqueda
 ```
+
 
 
